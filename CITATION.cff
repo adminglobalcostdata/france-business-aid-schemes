@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "France Business Aid Schemes (national, regional, EU)"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search 2,433 public aid schemes for French businesses (subsidies, loans, guarantees, tax relief): purpose, conditions, amounts, target companies, funders, territories and end date. No contact data. Embedded data, pay per record."
+url: "https://apify.com/phonic_lily/france-business-aid-schemes"
+repository-code: "https://github.com/adminglobalcostdata/france-business-aid-schemes"
+date-released: 2026-11-27
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - france

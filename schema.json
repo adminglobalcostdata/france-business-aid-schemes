@@ -1,0 +1,104 @@
+{
+ "columns": [
+  {
+   "name": "aid_id",
+   "type": "string",
+   "description": "DGE aid id."
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "description": "Scheme name."
+  },
+  {
+   "name": "purpose",
+   "type": "string",
+   "description": "Purpose."
+  },
+  {
+   "name": "operations",
+   "type": "string",
+   "description": "Eligible operations."
+  },
+  {
+   "name": "conditions",
+   "type": "string",
+   "description": "Conditions."
+  },
+  {
+   "name": "amount_text",
+   "type": "string",
+   "description": "Amount as stated (free text)."
+  },
+  {
+   "name": "beneficiaries",
+   "type": "string",
+   "description": "Target beneficiaries."
+  },
+  {
+   "name": "validated_on",
+   "type": "string",
+   "description": "Last validation date."
+  },
+  {
+   "name": "end_date",
+   "type": "string",
+   "description": "End date, null if open or unknown."
+  },
+  {
+   "name": "scope",
+   "type": "string",
+   "description": "territorial / national / european."
+  },
+  {
+   "name": "domain",
+   "type": "string",
+   "description": "Domain."
+  },
+  {
+   "name": "target_workforce",
+   "type": "string",
+   "description": "Target workforce bands."
+  },
+  {
+   "name": "target_company_age",
+   "type": "string",
+   "description": "Target company age."
+  },
+  {
+   "name": "sources",
+   "type": "string",
+   "description": "Source text and URLs."
+  },
+  {
+   "name": "funders",
+   "type": "string",
+   "description": "Funders (semicolon separated)."
+  },
+  {
+   "name": "aid_types",
+   "type": "string",
+   "description": "Aid types."
+  },
+  {
+   "name": "project_types",
+   "type": "string",
+   "description": "Project types."
+  },
+  {
+   "name": "company_profiles",
+   "type": "string",
+   "description": "Company profiles."
+  },
+  {
+   "name": "territories",
+   "type": "string",
+   "description": "Territories (first 25)."
+  },
+  {
+   "name": "territory_count",
+   "type": "number",
+   "description": "Number of territories."
+  }
+ ]
+}
